@@ -5,7 +5,7 @@
 </div>
 
 <p align="center">
-  <a href="https://apps.obtainium.imranr.dev/redirect?r=obtainium%3A%2F%2Fadd%2Fhttps%3A%2F%2Fgithub.com%2FBiri0%2Fdenaro"><img src="docs/assets/readme/get-it-on-obtainium.png" height="60" alt="Get it on Obtainium"></a>
+  <a href="https://apps.obtainium.imranr.dev/redirect?r=obtainium%3A%2F%2Fadd%2Fhttps%3A%2F%2Fgithub.com%2Frfmariano%2Fdenaro"><img src="docs/assets/readme/get-it-on-obtainium.png" height="60" alt="Get it on Obtainium"></a>
   <a href="https://f-droid.org/it/packages/it.rfmariano.denaro/"><img src="docs/assets/readme/get-it-on-fdroid.png" height="60" alt="Get it on F-Droid"></a>
   <a href="https://play.google.com/store/apps/details?id=it.rfmariano.denaro"><img src="docs/assets/readme/get-it-on-google-play.png" height="60" alt="Get it on Google Play"></a>
 </p>
